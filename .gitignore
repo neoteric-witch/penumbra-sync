@@ -6,6 +6,9 @@ project.lock.json
 .DS_Store
 *.pyc
 
+# Rider
+.idea
+
 # Visual Studio Code
 .vscode
 
